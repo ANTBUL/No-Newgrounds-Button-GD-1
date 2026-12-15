@@ -1,0 +1,14 @@
+{
+	"geode": "4.0.0",
+	"gd": {
+		"win": "*",
+		"android": "*",
+		"mac": "*",
+		"ios": "*"
+	},
+	"id": "tuusuario.no-newgrounds",
+	"name": "No Newgrounds Button",
+	"version": "v1.0.0",
+	"developer": "TuUsuario",
+	"description": "Quita el botón de Newgrounds del menú principal."
+}
